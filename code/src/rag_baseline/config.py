@@ -40,6 +40,21 @@ class BaselineSettings(BaseSettings):
     CORPUS_PROFILE: str = "duas-regulacoes-v4"
 
     RETRIEVAL_TOP_K: int = 5
+    COMPARISON_PER_NORM_TOP_K: int = Field(default=10, ge=1)
+    CALCULATION_RECOMPUTE: bool = True
+    SPAN_CONTEXT_IN_PROMPT: bool = True
+    SPAN_CONTEXT_IN_VERIFIER: bool = True
+    DEDUP_SPAN_BLOCKS: bool = True
+    INFER_CALCULATION: bool = True
+    QUOTE_REATTRIBUTION: bool = True
+    LLM_MODULO_VERIFIER: bool = False
+    ENTAILMENT_RESCUE: bool = False
+    QUESTION_PARTS: bool = False
+    REPAIR_FEEDBACK: bool = False
+    COMPLEMENT_PASS: bool = False
+    COMPLEMENT_VETTING: bool = False
+    COMPLEMENT_MAX_ADDED: int = 3
+    COMPLEMENT_GROUNDED_RELEVANCE: bool = False
     CHROMA_COLLECTION: str = "ufpi_graduacao_177_2012"
     CHROMA_PERSIST_DIR: Path = Path(".local/chroma")
     CORPUS_PATH: Path = Path("scripts/chunks_v2.json")

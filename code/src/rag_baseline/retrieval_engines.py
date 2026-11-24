@@ -71,8 +71,12 @@ class FilteredVectorEngine:
         self.service, self.resolver = service, resolver
 
     async def retrieve(
-        self, question, norm_id, *, sector=None, excluded_sources=None, query_embedding=None
+        self, question, norm_id, *, sector=None, excluded_sources=None, query_embedding=None,
+        top_k=None,
     ):
+        top_k = self.service.top_k if top_k is None else top_k
+        if top_k < 1:
+            raise ValueError("top_k must be positive")
         collection = self.service.vector_store.collection
         rows = collection.get(include=["metadatas"])
         ids, methods = [], Counter()
@@ -94,7 +98,7 @@ class FilteredVectorEngine:
         rows = collection.query(
             query_embeddings=[query_embedding],
             ids=ids,
-            n_results=min(self.service.top_k, len(ids)),
+            n_results=min(top_k, len(ids)),
             include=["documents", "metadatas", "distances"],
         )
         chunks = [

@@ -92,6 +92,32 @@ def classify_temporal_intent(
             or re.search(r"\be qual\b|\bcompare\b|\bdiferenca\b|\bcomparacao\b", text)
         )
     )
+    norm_reference = (
+        r"(?:resolucao\s*(?:(?:cepex|ufpi|n[ºo°]?\.?)\s*[/ ]*\s*)*)?"
+        r"\d[\d.]*\s*/\s*\d{4}\b"
+    )
+    change_request = bool(
+        re.search(
+            r"\b(?:mudou|alterou)\b|\b(?:o que|como) muda\b"
+            r"|\b(?:alteracao|diferencas?) entre\b"
+            r"|\bcompar(?:ado|ando) com\b"
+            rf"|\bem relacao (?:a|ao)\s+{norm_reference}"
+            rf"|\b(?:de|da|do)\s+(?:a\s+)?{norm_reference}\s+para\s+(?:a\s+)?{norm_reference}",
+            text,
+        )
+    )
+    if len(mentioned) > 1 and change_request:
+        comparison = True
+    for norm in records:
+        if (
+            change_request
+            and norm.norm_id in mentioned
+            and norm.status in ("revogada", "substituida")
+            and norm.superseded_by
+        ):
+            comparison = True
+            if norm.superseded_by not in mentioned:
+                mentioned.append(norm.superseded_by)
     validity = bool(
         re.search(
             r"\b(ainda (?:esta |e )?vigente|continua (?:em vigor|vigente)|"
@@ -381,12 +407,25 @@ def build_graph(
                 if state.get("query_embedding") is not None
                 else {}
             )
-            chunks = await service.retrieve(
-                state["question"],
-                sector=None if scope == "ambas" else scope,
-                excluded_sources=excluded,
-                **reuse,
-            )
+            temporal = state["temporal_intent"]
+            retrieve_comparison = getattr(service, "retrieve_comparison", None)
+            if (
+                temporal.mode == "comparison"
+                and len(temporal.norm_ids) >= 2
+                and callable(retrieve_comparison)
+            ):
+                chunks = await retrieve_comparison(
+                    state["question"],
+                    temporal_intent=temporal, sector=None if scope == "ambas" else scope,
+                    excluded_sources=excluded, **reuse,
+                )
+            else:
+                chunks = await service.retrieve(
+                    state["question"],
+                    sector=None if scope == "ambas" else scope,
+                    excluded_sources=excluded,
+                    **reuse,
+                )
             return {"chunks": chunks}
         except (OpenRouterError, CorpusNotIndexedError) as exc:
             return {"chunks": [], "error": type(exc).__name__}

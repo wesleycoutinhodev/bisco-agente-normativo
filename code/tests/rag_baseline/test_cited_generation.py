@@ -19,6 +19,12 @@ from tests.rag_baseline.test_citation_verifier import ROOT, claim
 from tests.rag_baseline.test_evidence_spans import chunk
 
 
+def legacy_span_prompt(monkeypatch):
+    """These tests pin the legacy span listing; the new listing has its own tests."""
+    monkeypatch.setenv("SPAN_CONTEXT_IN_PROMPT", "False")
+    monkeypatch.setenv("DEDUP_SPAN_BLOCKS", "False")
+
+
 def grounding(c):
     return TemporalGroundingContext(
         temporal_intent="indeterminate",
@@ -87,7 +93,8 @@ async def generate(client, c=None, temporal=None, **kwargs):
 
 
 @pytest.mark.asyncio
-async def test_accepted_first_call_and_schema_name():
+async def test_accepted_first_call_and_schema_name(monkeypatch):
+    legacy_span_prompt(monkeypatch)
     client = Client(payload(claim()))
     result = await generate(client, context_notice="Aviso do contexto.")
     assert result.citation_audit["action"] == "accepted"
@@ -378,7 +385,8 @@ async def test_default_mode_matches_explicit_v2_serialization_and_prompts():
 
 
 @pytest.mark.asyncio
-async def test_source_display_ceiling_does_not_drop_other_eligible_articles():
+async def test_source_display_ceiling_does_not_drop_other_eligible_articles(monkeypatch):
+    legacy_span_prompt(monkeypatch)
     first = chunk("Art. 68. A coordenação recebe o pedido.")
     second = chunk(
         "Art. 69. O recurso deve ser apresentado em 10 dias úteis.",

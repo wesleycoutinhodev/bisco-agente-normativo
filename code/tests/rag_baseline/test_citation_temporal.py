@@ -21,6 +21,13 @@ from rag_baseline.normative_output import (
 from rag_baseline.output_contracts import AllowedTemporalFacts, TemporalFact
 from tests.rag_baseline.test_cited_generation import Client, service
 
+
+def legacy_span_prompt(monkeypatch):
+    """These tests pin the legacy span listing; the new listing has its own tests."""
+    monkeypatch.setenv("SPAN_CONTEXT_IN_PROMPT", "False")
+    monkeypatch.setenv("DEDUP_SPAN_BLOCKS", "False")
+
+
 BASE = "ufpi-901-2031"
 LATER = "ufpi-902-2033"
 OTHER = "ufpi-903-2035"
@@ -224,7 +231,8 @@ async def test_fact_does_not_authorize_current_validity_and_calls_stay_bounded()
 
 
 @pytest.mark.asyncio
-async def test_prompt_exposes_fact_schema_and_each_evidence_role():
+async def test_prompt_exposes_fact_schema_and_each_evidence_role(monkeypatch):
+    legacy_span_prompt(monkeypatch)
     chunks = [chunk(), chunk(LATER, "15", rank=2), chunk(OTHER, "19", rank=3)]
     temporal = grounding(chunks, [relation()], ["historical", "posterior", "eligible"])
     client = Client(payload(claim()))
@@ -342,7 +350,8 @@ async def test_generation_passes_question_to_initial_and_repair_verification(rep
 
 
 @pytest.mark.asyncio
-async def test_no_temporal_facts_preserves_previous_prompt_and_behavior():
+async def test_no_temporal_facts_preserves_previous_prompt_and_behavior(monkeypatch):
+    legacy_span_prompt(monkeypatch)
     from rag_baseline.cited_generation import CITED_INSTRUCTION
 
     c = chunk()

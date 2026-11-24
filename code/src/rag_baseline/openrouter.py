@@ -132,6 +132,7 @@ class OpenRouterClient:
         model: str,
         schema_name: str = "RouterDecision",
         max_tokens: int | None = None,
+        temperature: float | None = None,
     ) -> str:
         response = await self._post(
             "/chat/completions",
@@ -141,7 +142,7 @@ class OpenRouterClient:
                     {"role": "system", "content": system_prompt},
                     {"role": "user", "content": user_prompt},
                 ],
-                "temperature": float(self.llm_temperature),
+                "temperature": float(self.llm_temperature if temperature is None else temperature),
                 "max_tokens": max_tokens or self.llm_max_tokens,
                 "response_format": {
                     "type": "json_schema",

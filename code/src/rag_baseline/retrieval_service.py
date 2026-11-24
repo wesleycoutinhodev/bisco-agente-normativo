@@ -4,6 +4,7 @@ import json
 from collections import Counter
 from dataclasses import asdict, dataclass
 
+from rag_baseline.config import BaselineSettings
 from rag_baseline.lexical_retrieval import lexical_candidates
 from rag_baseline.models import RetrievedChunk
 from rag_baseline.retrieval_engines import FilteredVectorEngine, MetadataExactEngine
@@ -48,12 +49,72 @@ def _as_chunk(candidate_id, document, metadata, rank):
     return RetrievedChunk(id=candidate_id, content=document, **metadata, rank=rank, distance=None)
 
 
+async def retrieve_comparison(
+    service, registry, question, *, temporal_intent, sector=None, excluded_sources=None,
+    query_embedding=None, top_k=None,
+):
+    """Search each requested norm under the same routed scope and embedding."""
+    if service.vector_store.count() == 0:
+        raise CorpusNotIndexedError("Normative corpus is not indexed")
+    if top_k is None:
+        top_k = getattr(service, "comparison_per_norm_top_k", None)
+    if top_k is None:
+        top_k = BaselineSettings().COMPARISON_PER_NORM_TOP_K
+    if top_k < 1:
+        raise ValueError("top_k must be positive")
+    norm_ids = list(dict.fromkeys(temporal_intent.norm_ids))
+    named_sources = {s for n in registry.norms if n.norm_id in norm_ids for s in n.sources}
+    excluded = [s for s in excluded_sources or [] if s not in named_sources]
+    if query_embedding is None:
+        query_embedding = (await service.openrouter.embed([question]))[0]
+    resolver = NormativeIdentityResolver(registry)
+    engine = FilteredVectorEngine(service, resolver)
+    chunks, seen, per_norm = [], set(), []
+    methods = Counter()
+    for norm_id in norm_ids:
+        found = await engine.retrieve(
+            question, norm_id, sector=sector, excluded_sources=excluded,
+            query_embedding=query_embedding, top_k=top_k,
+        )
+        per_norm.append(dict(
+            norm_id=norm_id, reason_code="comparison_per_norm", filter_applied=found.filters,
+            candidate_count=found.candidate_count, returned_count=len(found.chunks),
+        ))
+        methods.update(found.identity_methods)
+        for chunk in found.chunks:
+            if chunk.id not in seen:
+                seen.add(chunk.id)
+                chunks.append(chunk.model_copy(update={"rank": len(chunks) + 1}))
+    plan = RetrievalStrategySelector(registry).select(question, scope=sector or "ambas")
+    audit = dict(
+        strategy=RetrievalStrategy.VECTOR_FILTERED.value,
+        reason_code="comparison_per_norm", executed=True, routed_scope=sector or "ambas",
+        parsed_reference=asdict(plan.reference), consistency=plan.consistency,
+        filter_applied=[row["filter_applied"] for row in per_norm], per_norm=per_norm,
+        candidate_count=sum(row["candidate_count"] for row in per_norm),
+        returned_count=len(chunks), returned_candidates=_candidate_audit(chunks, resolver),
+        identity_resolution_method=dict(methods),
+    )
+    return chunks, audit
+
+
 class StrategyRagService:
     def __init__(self, service, version_filter, execution: RetrievalExecution):
         self._service, self._version_filter, self._execution = service, version_filter, execution
 
     def __getattr__(self, name):
         return getattr(self._service, name)
+
+    async def retrieve_comparison(self, question, *, temporal_intent, sector=None,
+                                  excluded_sources=None, query_embedding=None, top_k=None):
+        chunks, audit = await retrieve_comparison(
+            self._service, self._version_filter.registry, question,
+            temporal_intent=temporal_intent, sector=sector, excluded_sources=excluded_sources,
+            query_embedding=query_embedding, top_k=top_k,
+        )
+        self._execution.strategy = RetrievalStrategy.VECTOR_FILTERED
+        self._execution.audit = audit
+        return chunks
 
     async def retrieve(self, question, *, sector=None, excluded_sources=None, query_embedding=None):
         registry = self._version_filter.registry

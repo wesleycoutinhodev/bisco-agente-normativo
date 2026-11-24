@@ -34,6 +34,32 @@ class EvidenceSpan:
     related_norm_ids: tuple[str, ...] = ()
     paragraph: str | None = None
     sector: str | None = None
+    # Context informs reading; only `text` is literal quotation evidence.
+    head: str = ""
+    # Heads of the provisions that actually contain this span (parent chain).
+    context: tuple[str, ...] = ()
+    # A paragraph complements or excepts the caput without being governed by it.
+    complements: str | None = None
+    structure: str | None = None
+
+
+_STRUCTURE_LEVELS = (
+    ("Título", "title_number", "title_name"),
+    ("Capítulo", "chapter_number", "chapter_name"),
+    ("Seção", "section_number", "section_name"),
+    ("Subseção", "subsection_number", "subsection_name"),
+)
+
+
+def chunk_structure(chunk: RetrievedChunk) -> str | None:
+    parts = []
+    for label, number_field, name_field in _STRUCTURE_LEVELS:
+        number, name = getattr(chunk, number_field, None), getattr(chunk, name_field, None)
+        if not number and not name:
+            continue
+        part = f"{label} {number}" if number else label
+        parts.append(f"{part} — {name}" if name else part)
+    return "; ".join(parts) or None
 
 
 def temporal_fact_spans(grounding: TemporalGroundingContext) -> dict[str, EvidenceSpan]:
@@ -97,6 +123,7 @@ def temporal_fact_spans(grounding: TemporalGroundingContext) -> dict[str, Eviden
 
 def segment_chunk(chunk: RetrievedChunk, norm_id: str) -> list[EvidenceSpan]:
     root = f"{norm_id}:art{chunk.article_number}"
+    structure = chunk_structure(chunk)
     result = [
         EvidenceSpan(
             root,
@@ -108,6 +135,8 @@ def segment_chunk(chunk: RetrievedChunk, norm_id: str) -> list[EvidenceSpan]:
             None,
             chunk.content,
             sector=chunk.sector,
+            head="",
+            structure=structure,
         )
     ]
     markers = []
@@ -147,7 +176,32 @@ def segment_chunk(chunk: RetrievedChunk, norm_id: str) -> list[EvidenceSpan]:
         end = next((m[0] for m in markers[i + 1 :] if m[1] <= level), len(chunk.content))
         planned.append((span_id, address, kind, label, parent, start, end))
         stack.append((level, span_id))
+    # A container's head is its own wording before its first child marker.
+    first_child = {}
+    for span_id, _, _, _, parent, start, _ in planned:
+        first_child.setdefault(parent, start)
+    heads, parents, kinds = {}, {}, {}
+    for span_id, _, kind, _, parent, start, end in planned:
+        stop = first_child.get(span_id, end)
+        heads[span_id] = chunk.content[start:stop].strip()
+        parents[span_id], kinds[span_id] = parent, kind
+    caput = next((p[0] for p in planned if p[2] == "caput"), None)
     for span_id, address, kind, label, parent, start, end in planned:
+        chain = []
+        current = parent
+        while current in heads:
+            chain.append(current)
+            current = parents[current]
+        chain.reverse()
+        # A paragraph hangs from the article: the caput is complemented, not governing.
+        complements = (
+            heads[caput]
+            if kind != "caput"
+            and caput is not None
+            and heads[caput]
+            and (not chain or kinds[chain[0]] != "caput")
+            else None
+        )
         result.append(
             EvidenceSpan(
                 span_id,
@@ -161,6 +215,10 @@ def segment_chunk(chunk: RetrievedChunk, norm_id: str) -> list[EvidenceSpan]:
                 ambiguous=occurrences[address] > 1
                 or any(_inherited_ambiguity(parent, planned, occurrences)),
                 sector=chunk.sector,
+                head=heads[span_id],
+                context=tuple(heads[c] for c in chain if heads[c]),
+                complements=complements,
+                structure=structure,
             )
         )
     return result

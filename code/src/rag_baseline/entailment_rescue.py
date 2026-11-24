@@ -45,10 +45,14 @@ SCHEMA = {
 }
 
 
-def eligible(verdict, claim) -> bool:
+def eligible(verdict, claim, calculation: bool = False) -> bool:
+    """Rejected only as a literal-inference mismatch. A calculation is eligible only when
+    the code already checked it: any calculation_* code keeps it out of RESCUABLE."""
     codes = set(verdict.codes)
-    return (verdict.status == "rejected" and bool(codes) and codes <= RESCUABLE
-            and claim.basis in ELIGIBLE_BASES)
+    basis_ok = claim.basis in ELIGIBLE_BASES or (
+        calculation and claim.basis == "calculation" and claim.calculation is not None
+    )
+    return verdict.status == "rejected" and bool(codes) and codes <= RESCUABLE and basis_ok
 
 
 def provision_text(span) -> list[str]:

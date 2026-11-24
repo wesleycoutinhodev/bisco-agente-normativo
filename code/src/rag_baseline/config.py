@@ -55,6 +55,8 @@ class BaselineSettings(BaseSettings):
     COMPLEMENT_VETTING: bool = False
     COMPLEMENT_MAX_ADDED: int = 3
     COMPLEMENT_GROUNDED_RELEVANCE: bool = False
+    RESCUE_CALCULATION: bool = False
+    CALCULATION_PRECEDENCE: bool = False
     CHROMA_COLLECTION: str = "ufpi_graduacao_177_2012"
     CHROMA_PERSIST_DIR: Path = Path(".local/chroma")
     CORPUS_PATH: Path = Path("scripts/chunks_v2.json")

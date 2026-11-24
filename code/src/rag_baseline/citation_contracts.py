@@ -96,6 +96,7 @@ class CitationAudit(CitationModel):
     inferred_calculations: list[dict] = Field(default_factory=list)
     modulo: list[dict] = Field(default_factory=list)
     entailment: list[dict] = Field(default_factory=list)
+    superseded: list[dict] = Field(default_factory=list)
     notes: list[str] = Field(default_factory=list)
     caveats: list[str] = Field(default_factory=list)
     guard_violations: list[dict] = Field(default_factory=list)

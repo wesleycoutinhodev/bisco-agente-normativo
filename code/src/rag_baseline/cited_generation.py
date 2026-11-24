@@ -10,8 +10,10 @@ from pydantic import ValidationError
 from rag_baseline.citation_contracts import CitationAudit, CitedAnswer, cited_answer_schema
 from rag_baseline.citation_verifier import (
     _CALCULATION_NUMBER_PATTERN,
+    _NUMBER,
     LOAD_BEARING_ROLES,
     _calculation_text_value,
+    _conclusion_polarity,
     compose_claims,
     disposition,
     has_negation,
@@ -366,17 +368,85 @@ def _deterministic_verdicts(
     return verdicts
 
 
+_USER_ADDRESS = re.compile(r"^\s*sim\b|\b(?:voce|seu|sua|te)\b")
+_POSITIVE_MODAL = re.compile(
+    r"\b(?:pode|podera|poderao|tem direito|e possivel|sera dispensad\w*|esta dispensad\w*|"
+    r"e permitid\w*|e aceit\w*)\b"
+)
+_CONDITION = re.compile(r"\b(?:desde que|contanto que|caso|se)\b")
+
+
+def conditional_to_user(text: str) -> bool:
+    """'Você pode ..., desde que ...': a condition handed back to a user who gave the facts."""
+    text = normalize(text)
+    return bool(_USER_ADDRESS.search(text) and _POSITIVE_MODAL.search(text)
+                and _CONDITION.search(text))
+
+
+def _apply_calculation_precedence(answer, verdicts, audit, phase):
+    """A verified calculation showing the user's value fails the limit decides the case
+    (ConditionalQA-style: a condition the user's facts settle is applied, not returned).
+    A positive conditional addressed to that user is then dropped."""
+    failing = [
+        v.index for v in verdicts
+        if v.status == "supported"
+        and (answer.claims[v.index].basis == "calculation" or v.inferred_calculation is not None)
+        and _conclusion_polarity(answer.claims[v.index].text) is True
+    ]
+    if not failing:
+        return
+    for verdict in verdicts:
+        claim = answer.claims[verdict.index]
+        if (verdict.status == "supported" and verdict.index not in failing
+                and claim.basis in ("norm", "user_fact")
+                and conditional_to_user(claim.text)
+                and _conclusion_polarity(claim.text) is not True):
+            verdict.status, verdict.codes = "rejected", ["superseded_by_calculation"]
+            audit.superseded.append(dict(phase=phase, index=verdict.index, text=claim.text,
+                                         by=[answer.claims[i].text for i in failing]))
+
+
+_QUANTITY = re.compile(rf"\b{_NUMBER}\s+(?:\(\w+\)\s+)?(?:de\s+)?([a-z]{{3,}})")
+
+
+def _quantity_stems(text: str) -> set[str]:
+    return {m[1][:6] for m in _QUANTITY.finditer(normalize(text))}
+
+
+def settled_condition(text: str, question: str) -> bool:
+    """A conditional to the user whose condition measures something the user already stated
+    ('desde que comprove dois semestres' after 'lecionei por um semestre')."""
+    if not conditional_to_user(text):
+        return False
+    normalized = normalize(text)
+    condition = normalized[_CONDITION.search(normalized).start():]
+    return bool(_quantity_stems(condition) & _quantity_stems(question))
+
+
+def _apply_settled_conditions(answer, verdicts, audit, phase, question):
+    for verdict in verdicts:
+        claim = answer.claims[verdict.index]
+        if (verdict.status == "supported" and claim.basis in ("norm", "user_fact")
+                and settled_condition(claim.text, question)):
+            verdict.status, verdict.codes = "rejected", ["condition_settled_by_user"]
+            audit.superseded.append(dict(phase=phase, index=verdict.index, text=claim.text,
+                                         by=["condition_settled_by_user"]))
+
+
 async def _evaluate_async(
     service, answer, spans, base, check, audit, phase, question="", grounding=None,
-    *, modulo_enabled=True, entailment_enabled=False, **kwargs,
+    *, modulo_enabled=True, entailment_enabled=False, rescue_calculation=False,
+    calculation_precedence=False, **kwargs,
 ):
     if not modulo_enabled and not entailment_enabled:
-        return _evaluate(answer, spans, base, check, audit, phase, question, grounding, **kwargs)
+        return _evaluate(answer, spans, base, check, audit, phase, question, grounding,
+                         calculation_precedence=calculation_precedence, **kwargs)
     verdicts = _deterministic_verdicts(answer, spans, audit, phase, question, grounding, **kwargs)
     rescue_results = None
     if entailment_enabled:
         rescuer = EntailmentRescuer(service)
-        candidates = [v.index for v in verdicts if eligible(v, answer.claims[v.index])]
+        candidates = [v.index for v in verdicts
+                      if eligible(v, answer.claims[v.index], calculation=rescue_calculation)]
         outcomes = await asyncio.gather(
             *(rescuer.verify(question, answer.claims[i], spans) for i in candidates),
             return_exceptions=True,
@@ -390,7 +460,8 @@ async def _evaluate_async(
             rescue_results[index] = result
     if not modulo_enabled:
         return _evaluate(answer, spans, base, check, audit, phase, question, grounding,
-                         prepared_verdicts=verdicts, rescue_results=rescue_results, **kwargs)
+                         prepared_verdicts=verdicts, rescue_results=rescue_results,
+                         calculation_precedence=calculation_precedence, **kwargs)
     verifier = LLMModuloVerifier(service)
     indices = [i for i, c in enumerate(answer.claims) if c.basis != "absence"]
     results = await asyncio.gather(
@@ -407,13 +478,15 @@ async def _evaluate_async(
         modulo_results[index] = result
     return _evaluate(answer, spans, base, check, audit, phase, question, grounding,
                      prepared_verdicts=verdicts, modulo_results=modulo_results,
-                     rescue_results=rescue_results, **kwargs)
+                     rescue_results=rescue_results, calculation_precedence=calculation_precedence,
+                     **kwargs)
 
 
 def _evaluate(
     answer, spans, base, check, audit, phase, question="", grounding=None,
     *, calculation_recompute=None, span_context=None, infer_calculation=None,
     reattribute_quotes=False, prepared_verdicts=None, modulo_results=None, rescue_results=None,
+    calculation_precedence=False,
 ):
     verdicts = prepared_verdicts if prepared_verdicts is not None else _deterministic_verdicts(
         answer, spans, audit, phase, question, grounding,
@@ -445,6 +518,9 @@ def _evaluate(
         if (result.get("accepted") and verdict.status == "rejected"
                 and set(verdict.codes) <= RESCUABLE):
             verdict.status, verdict.codes = "supported", []
+    if calculation_precedence:
+        _apply_calculation_precedence(answer, verdicts, audit, phase)
+        _apply_settled_conditions(answer, verdicts, audit, phase, question)
     inferred = {}
     for verdict in verdicts:
         if verdict.inferred_calculation is not None and verdict.status == "supported":
@@ -660,6 +736,9 @@ REPAIR_HINTS = {
     "valor do usuário com o limite e conclua de acordo com ela.",
     "historical_claim_addresses_user": "A regra é de uma redação revogada; não a aplique ao "
     "usuário. Descreva-a como redação anterior ou aplique a redação vigente.",
+    "condition_settled_by_user": "O usuário já informou o dado de que a condição depende. Não "
+    "devolva a condição ('pode, desde que...'): compare o dado do usuário com o limite do "
+    "trecho, use basis=calculation e conclua se ele atende ou não.",
     "guard:absence_claim": "A afirmação diz o que a norma não prevê ou não estabelece. Isso não "
     "pode ser verificado: afirme somente o que o trecho estabelece.",
     "guard:deadline_mismatch": "O prazo do texto difere do prazo do trecho. Copie o número e a "
@@ -908,6 +987,8 @@ async def generate_cited(
         verdicts, first_guard, raw_body = await _evaluate_async(
             service, answer, spans, base, check, audit, "first", question, grounding,
             modulo_enabled=settings.LLM_MODULO_VERIFIER, entailment_enabled=settings.ENTAILMENT_RESCUE,
+                    rescue_calculation=settings.RESCUE_CALCULATION,
+                    calculation_precedence=settings.CALCULATION_PRECEDENCE,
             calculation_recompute=calculation_recompute, span_context=span_context,
             infer_calculation=infer_calculation, reattribute_quotes=reattribute_quotes,
         )
@@ -953,6 +1034,8 @@ async def generate_cited(
                 verdicts, second_guard, regenerated_body = await _evaluate_async(
                     service, answer, spans, base, check, audit, "repair", question, grounding,
                     modulo_enabled=settings.LLM_MODULO_VERIFIER, entailment_enabled=settings.ENTAILMENT_RESCUE,
+                    rescue_calculation=settings.RESCUE_CALCULATION,
+                    calculation_precedence=settings.CALCULATION_PRECEDENCE,
                     calculation_recompute=calculation_recompute, span_context=span_context,
             infer_calculation=infer_calculation, reattribute_quotes=reattribute_quotes,
                 )
@@ -1029,6 +1112,8 @@ async def generate_cited(
             verdicts, second_guard, regenerated_body = await _evaluate_async(
                 service, answer, spans, base, check, audit, "repair", question, grounding,
                 modulo_enabled=settings.LLM_MODULO_VERIFIER, entailment_enabled=settings.ENTAILMENT_RESCUE,
+                    rescue_calculation=settings.RESCUE_CALCULATION,
+                    calculation_precedence=settings.CALCULATION_PRECEDENCE,
                 calculation_recompute=calculation_recompute, span_context=span_context,
             infer_calculation=infer_calculation, reattribute_quotes=reattribute_quotes,
             )
@@ -1055,6 +1140,8 @@ async def generate_cited(
             evaluate_kwargs=dict(
                 modulo_enabled=settings.LLM_MODULO_VERIFIER,
                 entailment_enabled=settings.ENTAILMENT_RESCUE,
+                rescue_calculation=settings.RESCUE_CALCULATION,
+                calculation_precedence=settings.CALCULATION_PRECEDENCE,
                 calculation_recompute=calculation_recompute, span_context=span_context,
                 infer_calculation=infer_calculation, reattribute_quotes=reattribute_quotes,
             ),

@@ -30,7 +30,7 @@ services:
       context: .
       dockerfile: deploy/backend/Dockerfile
       args:
-        PROTOTYPE_GIT_TAG: ${PROTOTYPE_GIT_TAG:-tcc2-cond-v3.7-it4}
+        PROTOTYPE_GIT_TAG: ${PROTOTYPE_GIT_TAG:-tcc2-cond-v3.7-it10}
         PROTOTYPE_GIT_COMMIT: ${PROTOTYPE_GIT_COMMIT:-unknown}
     image: tcc2-prototype-backend:${PROTOTYPE_IMAGE_TAG:-v3.4-local}
     restart: unless-stopped
@@ -46,9 +46,12 @@ services:
       ROUTING_MODE: intent_v1
       GENERATION_MODE: cited_v3
       CORPUS_PROFILE: duas-regulacoes-v4
-      # v3.7-it4: rescue-only entailment check and actionable repair feedback.
+      # v3.7: rescue-only entailment check and actionable repair feedback.
       ENTAILMENT_RESCUE: "true"
       REPAIR_FEEDBACK: "true"
+      # v3.7-it10: checked calculations may be rescued; the user's facts settle conditions.
+      RESCUE_CALCULATION: "true"
+      CALCULATION_PRECEDENCE: "true"
       DATABASE_TYPE: postgres
       POSTGRES_HOST: ${POSTGRES_HOST:-postgres}
       POSTGRES_PORT: ${POSTGRES_PORT:-5432}

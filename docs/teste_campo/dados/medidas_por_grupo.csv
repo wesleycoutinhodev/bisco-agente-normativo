@@ -1,0 +1,15 @@
+grupo,medida,condicao,n,media,dp,mediana
+graduacao,pontuacao_0_a_10,consulta_manual,20,5.65,1.289,6.0
+graduacao,acerto_estrito_0_a_10,consulta_manual,20,4.15,1.785,4.0
+graduacao,tempo_medio_por_resposta_s,consulta_manual,20,144.4,45.9,155.8
+graduacao,pontuacao_0_a_10,consulta_assistida,20,7.775,0.966,7.75
+graduacao,acerto_estrito_0_a_10,consulta_assistida,20,6.95,1.146,7.0
+graduacao,tempo_medio_por_resposta_s,consulta_assistida,20,106.2,23.6,102.9
+graduacao,sus_0_a_100,consulta_assistida,19,80.5,10.2,82.5
+pos_graduacao,pontuacao_0_a_10,consulta_manual,7,5.929,2.76,6.5
+pos_graduacao,acerto_estrito_0_a_10,consulta_manual,7,4.286,3.039,5
+pos_graduacao,tempo_medio_por_resposta_s,consulta_manual,7,143.7,76.7,99.3
+pos_graduacao,pontuacao_0_a_10,consulta_assistida,7,7.571,1.592,8.0
+pos_graduacao,acerto_estrito_0_a_10,consulta_assistida,7,6.143,2.478,7
+pos_graduacao,tempo_medio_por_resposta_s,consulta_assistida,7,88.9,17.2,89.5
+pos_graduacao,sus_0_a_100,consulta_assistida,7,91.1,10.2,92.5

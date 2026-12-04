@@ -119,7 +119,7 @@ No Linux/WSL, use `cp .env.example .env` e `./scripts/start-local.sh`. [Instala�
 | [Linux e operação](docs/DEPLOY_LINUX.md) | Docker, API isolada e provedores alternativos |
 | [API](docs/API.md) | Rotas, autenticação e referências estruturadas |
 | [Avaliação histórica por QP](docs/tcc2/AVALIACAO_TCCII_JEV_V2.md) | Evidências das condições anteriores |
-| [Teste de campo](docs/teste_campo/README.md) | Protocolo (TCLE, roteiro, métricas e análise) e questões do teste com estudantes |
+| [Teste de campo](docs/teste_campo/README.md) | Protocolo (TCLE, roteiro, métricas e análise), questões, gabarito e [dados agregados](docs/teste_campo/dados/README.md) do teste com estudantes |
 
 ## Licença e créditos
 

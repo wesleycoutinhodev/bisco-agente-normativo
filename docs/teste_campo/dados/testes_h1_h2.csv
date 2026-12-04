@@ -1,0 +1,5 @@
+hipotese,grupo,p_exato,p_holm,r_rb
+H1 (pontuacao),graduacao,3.81e-06,1.53e-05,1.0
+H2 (tempo),graduacao,0.000261,0.00078,-0.857
+H1 (pontuacao),pos_graduacao,0.125,0.219,0.762
+H2 (tempo),pos_graduacao,0.109,0.219,-0.714

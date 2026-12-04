@@ -8,6 +8,9 @@ Materiais complementares:
 - [`data/resolucoes/`](../../data/resolucoes/) — PDFs das resoluções entregues aos participantes, os mesmos usados pelo assistente.
 - O gabarito (resposta, dispositivos e critérios de acerto por questão) é de uso interno da pesquisa e não é publicado nem divulgado aos participantes.
 
+> **Nota posterior à coleta (04/12/2026).** O texto do protocolo foi mantido como estava antes do teste. Encerrada a coleta, o [gabarito](GABARITO.md) e os [dados agregados](dados/README.md) foram publicados.
+
+
 ---
 
 ## 1. Objetivo e perguntas de pesquisa

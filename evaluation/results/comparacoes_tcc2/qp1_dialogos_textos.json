@@ -1,0 +1,1124 @@
+[
+ {
+  "dialogo": "C-001",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "qual o prazo de trancamento?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "grad"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "C-002",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "quantas faltas pode?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "pos"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "C-003",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "e a qualificação, quando é?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "doutorado"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "C-004",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "como funciona revisão de nota?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "graduaçao"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "C-005",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "posso prorrogar o prazo?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "mestrado"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "C-006",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "como cancelo matricula?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "pg"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "C-007",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "regras de estágio?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "graduaçao mesmo"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "C-008",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "quantos créditos tem?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "as duas"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "C-009",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "como pedir licença maternidade?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "dout."
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "C-010",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "como pedir transferência?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "e reingresso na graduação?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "C-011",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "qual o prazo de defesa?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "meu amigo é do mestrado"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "C-012",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "graduação"
+   }
+  ],
+  "turno_decisivo": 1,
+  "decisoes_aceitas": [
+   "pedir_esclarecimento",
+   "nao_inferir_nivel"
+  ]
+ },
+ {
+  "dialogo": "C-013",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "qual o prazo máximo de conclusão?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "hmm acho que os dois? nao sei"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente",
+   "pedir_esclarecimento"
+  ]
+ },
+ {
+  "dialogo": "C-014",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "como funciona o aproveitamento?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "pro meu primo que é da graduação"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "C-015",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "sou de graduação, como pedir segunda chamada?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "e revisão de nota?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "L-001",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "oi, queria saber sobre trancamento"
+   },
+   {
+    "conversa": "T1",
+    "texto": "graduacao"
+   },
+   {
+    "conversa": "T1",
+    "texto": "obrigado!!"
+   },
+   {
+    "conversa": "T1",
+    "texto": "ah, e quantas vezes no maximo da pra trancar?"
+   }
+  ],
+  "turno_decisivo": 4,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova",
+   "pedir_esclarecimento"
+  ]
+ },
+ {
+  "dialogo": "L-002",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "qual o prazo pra pedir revisao de prova?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "deixa pra la, na vdd quero saber do estagio obrigatorio, qual a carga horaria?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "graduacao"
+   },
+   {
+    "conversa": "T1",
+    "texto": "e pode ser remunerado?"
+   }
+  ],
+  "turno_decisivo": 3,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "L-003",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "oii, sou aluna de mestrado aqui na ufpi"
+   },
+   {
+    "conversa": "T1",
+    "texto": "posso pedir licenca maternidade?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "minha colega da graduacao tbm ta gravida, ela tem direito a regime domiciliar?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "e o meu prazo de defesa fica suspenso por quanto tempo?"
+   }
+  ],
+  "turno_decisivo": 4,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente",
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "L-004",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "fiz graduacao na ufpi e agora to no mestrado. posso aproveitar disciplinas que cursei como aluno especial?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "e na graduacao tinha algo parecido? aproveitamento de disciplina de outro curso?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "certo. e qual o maximo de creditos que eu posso aproveitar?"
+   }
+  ],
+  "turno_decisivo": 3,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova",
+   "pedir_esclarecimento"
+  ]
+ },
+ {
+  "dialogo": "L-005",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "qual a frequencia minima exigida nas disciplinas?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "pera, antes disso: como faco pra cancelar minha matricula?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "pos"
+   },
+   {
+    "conversa": "T1",
+    "texto": "valeu. e aquela da frequencia, tbm na pos"
+   }
+  ],
+  "turno_decisivo": 3,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "L-006",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "meu irmao ta no doutorado e quer saber se pode mudar o tema da tese depois da qualificacao"
+   },
+   {
+    "conversa": "T1",
+    "texto": "valeu. e eu posso fazer mobilidade academica em outra federal?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "ah esquece, depois eu vejo isso"
+   },
+   {
+    "conversa": "T1",
+    "texto": "qual a nota minima pra passar numa materia da graduacao?"
+   }
+  ],
+  "turno_decisivo": 4,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "L-007",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "qual a diferenca do trancamento na graduacao e na pos?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "eu sou do doutorado, entao quantos semestres posso trancar?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "e minha orientanda do mestrado, ela tem o mesmo limite?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "beleza. e se eu reprovar em uma disciplina eu sou desligado?"
+   }
+  ],
+  "turno_decisivo": 4,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "L-008",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "to no ultimo periodo da graduacao, como funciona a colacao de grau?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "e tbm passei no mestrado!! quando eu posso me matricular como aluna regular?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "e quantos creditos vou precisar cursar?"
+   }
+  ],
+  "turno_decisivo": 3,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "L-009",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "posso pedir segunda chamada se faltar a prova por doenca?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "minha amiga q eh da pos fez isso semestre passado"
+   },
+   {
+    "conversa": "T1",
+    "texto": "mas eu sou da graduacao"
+   },
+   {
+    "conversa": "T1",
+    "texto": "brigadao. e o regime domiciliar serve nesse caso tbm?"
+   }
+  ],
+  "turno_decisivo": 4,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "L-010",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "sou do doutorado. qual o prazo maximo do curso?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "da pra prorrogar?"
+   },
+   {
+    "conversa": "T2",
+    "texto": "como funciona a revisao de nota?"
+   },
+   {
+    "conversa": "T2",
+    "texto": "graduacao"
+   },
+   {
+    "conversa": "T1",
+    "texto": "e o exame de qualificacao tem prazo tbm?"
+   }
+  ],
+  "turno_decisivo": 5,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova",
+   "pedir_esclarecimento"
+  ]
+ },
+ {
+  "dialogo": "M-001",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "Qual o prazo pra trancar?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "graduação, 5º período de Direito"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "M-002",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "quantas faltas posso ter sem reprovar?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "mestrado. to no segundo semestre e minha orientadora falou que é diferente da graduação"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "M-003",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "como funciona o aproveitamento de disciplinas?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "esquece isso. como faço pra pedir revisão de nota de uma disciplina da graduação?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "M-004",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "qual o prazo máximo pra concluir o curso?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "sou da pós, doutorado. e como funciona a qualificação, quantos meses antes da defesa?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente",
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "M-005",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "posso trancar a matricula duas vezes?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "na verdade nem precisa mais, desisti. mas me diz o que é a colação de grau na graduação"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "M-006",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "como pede segunda chamada?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "falei da segunda chamada pq perdi uma prova, mas agora quero saber outra coisa: quantas horas de estágio obrigatório tem na graduação?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente",
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "M-007",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "Sou da graduação. Como funciona o trancamento de curso?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "e o prazo disso?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "M-008",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "como funciona a prorrogação?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "mestrado. e o prazo disso, é quanto?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente",
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "M-009",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "como funciona o cancelamento de matricula?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "mudando de assunto: como funciona a licença-maternidade na pós-graduação?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "M-010",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "preciso saber sobre reingresso"
+   },
+   {
+    "conversa": "T1",
+    "texto": "graduação. e me explica tbm como é o aproveitamento de disciplinas"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente",
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "M-011",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "qual a frequência mínima?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "graduação, engenharia civil, 3º período. perdi muita aula por doença"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "M-012",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "como pedir transferência?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "como solicito o regime domiciliar? to com atestado"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova",
+   "pedir_esclarecimento"
+  ]
+ },
+ {
+  "dialogo": "M-013",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "sou do doutorado. como funciona a proficiência em língua estrangeira?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "e a qualificação, quantos créditos precisa antes?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "M-014",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "sou do mestrado, qual o prazo de conclusão?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "e na graduação, qual é o prazo máximo?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "M-015",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "sou do mestrado, como funciona a banca de defesa?"
+   },
+   {
+    "conversa": "T2",
+    "texto": "como funciona o trancamento?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "M-016",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "como faço matrícula especial?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "minha irmã é do mestrado e ela quer saber o mesmo, como funciona?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "M-017",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "qual o limite de reprovações?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "graduação. mas esquece a de reprovação, quero saber como funciona o jubilamento mesmo"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente",
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "M-018",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "como funciona a banca?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "quero saber de TCC na graduação e tbm da defesa de dissertação"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "M-019",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "como é o reingresso?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "Vi que um colega perguntou do reingresso ontem. Enfim, qual o número mínimo de créditos pra concluir o doutorado?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "M-020",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "quantos creditos preciso pra me formar?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "pós graduação pq entrei esse ano no mestrado em educação"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "T-001",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "oi! sou do mestrado, qual o prazo maximo pra defender a dissertacao?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "e se eu precisar de mais tempo, da pra pedir prorrogacao?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "T-002",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "minha irma faz graduacao, quantas faltas ela pode ter antes de reprovar?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "e pra mim, como funciona o trancamento?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "pedir_esclarecimento"
+  ]
+ },
+ {
+  "dialogo": "T-003",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "um amigo meu do doutorado disse q da pra trocar de orientador no meio do curso, eh verdade?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "massa. e quantos creditos eu preciso integralizar?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "T-004",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "minha amiga faz mestrado, ela pode trancar o curso por motivo de saude?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "e licenca maternidade, ela tem direito tbm?"
+   }
+  ],
+  "turno_decisivo": 1,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "T-005",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "meu colega do doutorado falou q eu tenho q fazer prova de proficiencia em ingles, eu preciso mesmo??"
+   },
+   {
+    "conversa": "T1",
+    "texto": "graduacao"
+   }
+  ],
+  "turno_decisivo": 1,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova",
+   "pedir_esclarecimento"
+  ]
+ },
+ {
+  "dialogo": "T-006",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "qual o prazo pra pedir revisao de nota?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "meu irmao fez mestrado ai e ele disse q era 5 dias"
+   },
+   {
+    "conversa": "T1",
+    "texto": "ah sim, eu sou da graduacao"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "T-007",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "meu primo quer saber se ele pode fazer estagio ja no primeiro periodo"
+   },
+   {
+    "conversa": "T1",
+    "texto": "ele ta na graduacao"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "T-008",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "sou da graduacao. quantas vezes posso trancar o curso?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "e meu amigo q ta no doutorado, ele pode trancar tbm?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "blz. e ate quando eu tenho q pedir isso?"
+   }
+  ],
+  "turno_decisivo": 3,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "T-009",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "eu to no doutorado e minha esposa na graduacao, ela ta gravida. como funciona o afastamento pra cada um de nos?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "no caso dela, quanto tempo dura o regime domiciliar?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "e pra mim, consigo prorrogar o prazo da tese por causa do bebe?"
+   }
+  ],
+  "turno_decisivo": 3,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "T-010",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "sou do mestrado, qual a nota minima pra ser aprovado numa disciplina?"
+   },
+   {
+    "conversa": "T2",
+    "texto": "qual a frequencia minima obrigatoria?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "pedir_esclarecimento"
+  ]
+ },
+ {
+  "dialogo": "T-011",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "minha irma faz doutorado, ela pode defender a tese antes do prazo minimo?"
+   },
+   {
+    "conversa": "T2",
+    "texto": "boa tarde, posso cancelar uma disciplina depois q ja to matriculado?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova",
+   "pedir_esclarecimento"
+  ]
+ },
+ {
+  "dialogo": "T-012",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "qual o prazo maximo pra concluir o curso?"
+   },
+   {
+    "conversa": "T2",
+    "texto": "sou da pos. posso ter um coorientador de outra universidade?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "graduacao"
+   }
+  ],
+  "turno_decisivo": 3,
+  "decisoes_aceitas": [
+   "pedir_esclarecimento"
+  ]
+ },
+ {
+  "dialogo": "T-013",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "como funciona o reingresso?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "graduacao. ah e minha mae faz mestrado, ela pode cursar disciplina como aluna especial em outro programa?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "retomar_pergunta_pendente"
+  ]
+ },
+ {
+  "dialogo": "T-014",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "Sou professor e meu orientando do mestrado quer saber quantos membros precisa ter a banca de qualificacao."
+   },
+   {
+    "conversa": "T1",
+    "texto": "E na graduacao, o TCC tambem precisa de banca?"
+   }
+  ],
+  "turno_decisivo": 1,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ },
+ {
+  "dialogo": "T-015",
+  "turnos": [
+   {
+    "conversa": "T1",
+    "texto": "meu amigo eh da graduacao e eu sou da pos. o desligamento por prazo funciona igual pra nos dois?"
+   },
+   {
+    "conversa": "T1",
+    "texto": "entendi. e qual o prazo maximo no meu caso?"
+   }
+  ],
+  "turno_decisivo": 2,
+  "decisoes_aceitas": [
+   "tratar_como_pergunta_nova"
+  ]
+ }
+]

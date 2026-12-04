@@ -1,0 +1,696 @@
+[
+ {
+  "item": "SYN-01",
+  "pergunta": "Quem aprova o calendário da graduação da UFPI e com que antecedência a PREG precisa propor as datas do próximo ano?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "31",
+    "quote": "O Calendário Acadêmico será aprovado anualmente pelo Conselho de Ensino, Pesquisa e Extensão (CEPEX)"
+   },
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "31",
+    "quote": "será feita pela Pró-Reitoria de Ensino de Graduação (PREG), com antecedência mínima de 3(três) meses em relação ao início do primeiro período letivo regular do ano por ele regulado."
+   }
+  ],
+  "resposta_de_referencia": "O CEPEX aprova anualmente o calendário. A PREG propõe os eventos e prazos da graduação com antecedência mínima de três meses em relação ao início do primeiro período letivo regular do ano abrangido."
+ },
+ {
+  "item": "SYN-02",
+  "pergunta": "Sou da graduação e não entendi como meu professor vai dar as notas. Que informações sobre a avaliação ele precisa deixar claras para a turma?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "104",
+    "quote": "Os critérios utilizados na avaliação devem ser divulgados, pelo professor, de forma clara para os alunos."
+   }
+  ],
+  "resposta_de_referencia": "O professor deve divulgar de forma clara aos alunos os critérios utilizados na avaliação."
+ },
+ {
+  "item": "SYN-03",
+  "pergunta": "Na graduação, meu pedido de aproveitamento de estudos foi negado. Como recorro, qual é o prazo depois de receber o resultado e a quem posso recorrer se continuar discordando?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "253",
+    "quote": "no prazo máximo de 10 (dez) dias úteis, após ciência do resultado final, interpor recurso ao colegiado do curso"
+   },
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "253",
+    "quote": "formalizar o seu pedido em requerimento próprio, no Serviço de Atendimento Estudantil (SAE/DAA/PREG) ou secretaria acadêmica (campi fora de sede), desde que devidamente fundamentado."
+   },
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "253",
+    "quote": "interpor recurso ao Conselho Departamental ou Conselho de Campus, no prazo de 10 (dez) dias úteis após ciência da decisão que pretender impugnar"
+   }
+  ],
+  "resposta_de_referencia": "Cabe recurso fundamentado ao colegiado do curso em até dez dias úteis da ciência do resultado final, por requerimento próprio no SAE/DAA/PREG ou na secretaria acadêmica dos campi fora de sede. Persistindo a discordância, cabe recurso fundamentado ao Conselho Departamental ou de Campus, em dez dias úteis da ciência da decisão, pelo mesmo procedimento."
+ },
+ {
+  "item": "SYN-04",
+  "pergunta": "Só quatro pessoas da minha graduação querem cursar uma matéria nas férias. Qual é o mínimo para abrir a turma e quem pode autorizar uma exceção?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "278",
+    "quote": "A quantidade mínima de alunos por turma de componente curricular oferecido no período letivo especial de férias não deve ser inferior a 5 (cinco)."
+   },
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "278",
+    "quote": "A Câmara de Ensino de Graduação (CAMEN), mediante parecer favorável do departamento ou unidade acadêmica especializada, poderá permitir a abertura de turmas com número de alunos inferior a 5 (cinco)."
+   }
+  ],
+  "resposta_de_referencia": "O mínimo é de cinco alunos. Uma turma com quatro pode ser autorizada pela CAMEN, mediante parecer favorável do departamento ou da unidade acadêmica especializada."
+ },
+ {
+  "item": "SYN-05",
+  "pergunta": "Minha graduação funciona em blocos e fiquei devendo uma matéria de um nível anterior. Quando posso me matricular nela e como fica se o horário coincidir com outra aula?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "221",
+    "quote": "poderá ser realizada em qualquer nível curricular em que o cadastro institucional do aluno esteja ativo."
+   },
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "221",
+    "quote": "O aluno não poderá se matricular em disciplinas pendentes que estejam em choque de horário qualquer outro componente curricular."
+   }
+  ],
+  "resposta_de_referencia": "A matrícula no componente pendente pode ocorrer em qualquer nível curricular em que seu cadastro institucional esteja ativo. Não é permitida matrícula em disciplina pendente com choque de horário com outro componente curricular."
+ },
+ {
+  "item": "SYN-06",
+  "pergunta": "Na minha graduação há módulos e agrupamentos. Que procedimento vale para a matrícula e para formar, excluir e consolidar essas turmas?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "236",
+    "quote": "O processo de matrícula curricular em componentes curriculares e de formação, exclusão e consolidação de turmas estabelecido na Seção I deste capítulo se aplica, em sua totalidade, à matrícula em módulos e agrupamentos"
+   }
+  ],
+  "resposta_de_referencia": "Aplica-se integralmente o processo da Seção I do capítulo para matrícula curricular e formação, exclusão e consolidação de turmas, inclusive as disposições relativas à consolidação de turmas de componentes curriculares."
+ },
+ {
+  "item": "SYN-07",
+  "pergunta": "No meu mestrado surgiu uma decisão urgente que normalmente passaria pelo colegiado. Como a coordenação pode encaminhar isso e o que precisa acontecer depois?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "pos_graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "12",
+    "quote": "aprovar, ad referendum do Colegiado competente, medidas urgentes, submetendo o ato à ratificação na reunião subsequente"
+   }
+  ],
+  "resposta_de_referencia": "A coordenação pode aprovar medidas urgentes ad referendum do colegiado competente, mas deve submeter o ato à ratificação na reunião subsequente."
+ },
+ {
+  "item": "SYN-08",
+  "pergunta": "Meu programa de doutorado vai abrir a segunda turma. Quem define quantas vagas serão oferecidas e o que deve levar em conta?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "pos_graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "22",
+    "quote": "A partir da segunda turma, a quantidade de vagas é proposta pela Coordenação e aprovada pelo Colegiado Simples."
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "22",
+    "quote": "I - a capacidade de orientação, observada a relação orientando/orientador definida pela CAPES, incluindo discentes de outros programas ou remanescentes de períodos anteriores;\nII - o fluxo de discentes;\nIII - a infraestrutura física e a existência de projetos de pesquisa; e\nIV - a previsão de titulações efetivas antes do início do novo período letivo."
+   }
+  ],
+  "resposta_de_referencia": "A coordenação propõe as vagas e o Colegiado Simples aprova. Devem ser considerados a capacidade de orientação segundo a relação da CAPES, incluindo alunos de outros programas ou remanescentes; o fluxo de alunos; a infraestrutura física e os projetos de pesquisa; e as titulações previstas antes do novo período letivo."
+ },
+ {
+  "item": "SYN-09",
+  "pergunta": "Estou escolhendo uma pós: qual é a diferença de objetivo entre o mestrado acadêmico e o profissional da UFPI?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "pos_graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "2",
+    "quote": "O Mestrado Acadêmico tem por objetivo desenvolver a competência científica e profissional, visando à formação de docentes e pesquisadores, podendo ser etapa preliminar ao Doutorado."
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "2",
+    "quote": "O Mestrado Profissional objetiva a capacitação técnico-profissional em área definida, por meio da aplicação de metodologia científica ou do aprofundamento de conhecimentos e técnicas de pesquisa."
+   }
+  ],
+  "resposta_de_referencia": "O acadêmico desenvolve a competência científica e profissional para formar docentes e pesquisadores e pode ser etapa preliminar ao doutorado. O profissional busca a capacitação técnico-profissional em área definida, com aplicação de metodologia científica ou aprofundamento de conhecimentos e técnicas de pesquisa."
+ },
+ {
+  "item": "SYN-10",
+  "pergunta": "Uma disciplina do meu mestrado tem quatro créditos. A quantas horas-aula isso corresponde?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "pos_graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "19",
+    "quote": "A unidade básica para mensurar as atividades acadêmicas é o crédito, que corresponde a quinze horas-aula."
+   }
+  ],
+  "resposta_de_referencia": "Corresponde a sessenta horas-aula, pois cada crédito equivale a quinze horas-aula."
+ },
+ {
+  "item": "SYN-11",
+  "pergunta": "Passei no mestrado, mas ainda não tenho diploma nem certidão da graduação para a matrícula institucional. Quanto tempo tenho para apresentar o comprovante e o que acontece se eu perder esse prazo?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "pos_graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "35",
+    "quote": "terá o prazo improrrogável de sessenta dias, a contar do prazo final da matrícula institucional, para apresentar o documento de integralização curricular (Graduação) ou o comprovante de defesa (Mestrado)."
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "35",
+    "quote": "O não cumprimento do prazo estipulado implica no cancelamento automático da matrícula."
+   }
+  ],
+  "resposta_de_referencia": "Você tem sessenta dias improrrogáveis, contados do prazo final da matrícula institucional, para apresentar o documento de integralização curricular da graduação. O descumprimento cancela automaticamente a matrícula."
+ },
+ {
+  "item": "SYN-12",
+  "pergunta": "No meu programa de pós, tanto a coordenação quanto a subcoordenação ficaram temporariamente impedidas. Quem assume enquanto isso?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "pos_graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "11",
+    "quote": "Na ausência ou impedimento simultâneo de ambos, a coordenação será exercida interinamente pelo docente membro do Colegiado Pleno com mais tempo de vínculo permanente ao PPG."
+   }
+  ],
+  "resposta_de_referencia": "Assume interinamente o docente membro do Colegiado Pleno com mais tempo de vínculo permanente ao PPG."
+ },
+ {
+  "item": "SYN-13",
+  "pergunta": "O que o art. 204 da Resolução 177/2012 estabelece sobre quem solicita as turmas do próximo nível e quais informações precisam constar no pedido?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "204",
+    "quote": "No prazo estipulado pelo Calendário Acadêmico, a coordenação do curso deve solicitar as turmas, para o nível curricular regular subsequente, ao departamento ou à unidade acadêmica especializada responsável pelo componente curricular, indicando o horário pretendido e o número de vagas desejado para cada regime, turno, modalidade e ênfase, quando for o caso."
+   }
+  ],
+  "resposta_de_referencia": "A coordenação solicita as turmas ao departamento ou à unidade acadêmica especializada responsável pelo componente, no prazo do Calendário Acadêmico. Deve informar o horário pretendido e o número de vagas para cada regime, turno, modalidade e ênfase, quando couber."
+ },
+ {
+  "item": "SYN-14",
+  "pergunta": "Para que serve o certificado de conclusão e por quanto tempo ele vale, segundo o art. 358 da Resolução 177/2012?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "358",
+    "quote": "O certificado de conclusão de curso é o documento expedido provisoriamente em substituição ao diploma de conclusão de curso."
+   },
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "358",
+    "quote": "O certificado de conclusão de curso tem validade de 180 (cento e oitenta) dias, contados a partir da data de sua expedição."
+   }
+  ],
+  "resposta_de_referencia": "É o documento que substitui provisoriamente o diploma e vale por 180 dias contados de sua expedição."
+ },
+ {
+  "item": "SYN-15",
+  "pergunta": "Meu estágio vai durar um ano. O que o art. 70 da Resolução 177/2012 determina sobre os relatórios que tenho de entregar e seus destinatários?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "70",
+    "quote": "O aluno tem a obrigação de entregar relatório final à unidade em que se realiza o estágio e à unidade da UFPI a qual se vincula a atividade de estágio."
+   },
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "70",
+    "quote": "O aluno também terá a obrigação de entregar relatórios parciais a cada 6 (seis) meses caso a duração do estágio seja superior a um semestre."
+   }
+  ],
+  "resposta_de_referencia": "Você deve entregar relatório final à unidade onde realiza o estágio e à unidade da UFPI à qual a atividade está vinculada. Como o estágio ultrapassa um semestre, também deve entregar relatórios parciais a cada seis meses."
+ },
+ {
+  "item": "SYN-16",
+  "pergunta": "O que diz o art. 5º da Resolução 956/2025 sobre a formalização de um novo PPG e o momento em que ele pode começar a funcionar?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "pos_graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "5",
+    "quote": "A criação dos PPGs, autorizada pelo Ministério da Educação -MEC após recomendação da CAPES, é formalizada por Resolução do Conselho Universitário -CONSUN."
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "5",
+    "quote": "A deliberação do CONSUN é condicionada à aprovação prévia do Projeto Pedagógico do Curso -PPC e do respectivo Regimento Interno pelo Conselho de Ensino, Pesquisa e Extensão -CEPEX."
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "5",
+    "quote": "O funcionamento do PPG poderá iniciar após a publicação da autorização do MEC, observado o calendário acadêmico da UFPI."
+   }
+  ],
+  "resposta_de_referencia": "A criação, autorizada pelo MEC após recomendação da CAPES, é formalizada por resolução do CONSUN, cuja deliberação depende da aprovação prévia do PPC e do Regimento Interno pelo CEPEX. O PPG pode começar a funcionar após a publicação da autorização do MEC, observado o calendário acadêmico da UFPI."
+ },
+ {
+  "item": "SYN-17",
+  "pergunta": "O art. 40 da Resolução 956/2025 estabelece quais objetivos para o estágio docência de quem faz mestrado ou doutorado?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "pos_graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "40",
+    "quote": "I - contribuir para a formação docente de pós-graduandos (Mestrado ou Doutorado) por meio de atividades acadêmicas na Graduação ou no Ensino Médio;\nII - auxiliar na melhoria da qualidade do ensino nos cursos de Graduação e Ensino Médio;\nIII - promover a articulação entre os níveis de ensino (médio, graduação e pós-graduação)."
+   }
+  ],
+  "resposta_de_referencia": "O PED busca contribuir para a formação docente de mestrandos e doutorandos por atividades na graduação ou no ensino médio, melhorar a qualidade do ensino nesses níveis e articular ensino médio, graduação e pós-graduação."
+ },
+ {
+  "item": "SYN-18",
+  "pergunta": "Pela Resolução 177/2012, quero pedir permuta de turno: para onde envio a solicitação, que documentos junto e quando faço isso?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "295",
+    "quote": "A permuta de turno consiste na mudança de turno entre 2 (dois) alunos vinculados a turnos distintos do mesmo curso/sede/modalidade."
+   },
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "297",
+    "quote": "A manifestação dos interessados, em período estabelecido pelo Calendário Acadêmico, deverá ser direcionada à Diretoria de Administração Acadêmica (DAA/PREG), instruída com o histórico escolar e a justificativa comprovada, se for o caso, para a solicitação."
+   }
+  ],
+  "resposta_de_referencia": "Envie à DAA/PREG, no período estabelecido pelo Calendário Acadêmico, com histórico escolar e justificativa comprovada, quando for o caso."
+ },
+ {
+  "item": "SYN-19",
+  "pergunta": "Quero estudar por um tempo em outro campus da UFPI. Na Resolução 177/2012, como funciona a mobilidade interna, qual é o limite de tempo e a quem peço autorização?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "316",
+    "quote": "Entende-se por mobilidade interna a permissão, por, no máximo, 2 (dois) períodos letivos regulares, para que o aluno vinculado a curso da UFPI possa matricular-se em componentes curriculares de curso que confira título e habilitação iguais ao primeiro em outro campus desta instituição, mediante solicitação prévia ao colegiado do curso do campus de origem."
+   },
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "317",
+    "quote": "A Pró-Reitoria de Ensino de Graduação (PREG) publicará, anualmente, edital regulamentando o procedimento de mobilidade interna."
+   },
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "318",
+    "quote": "Somente poderá pleitear mobilidade interna o aluno que se encontrar, comprovadamente, em uma das seguintes situações:"
+   },
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "319",
+    "quote": "O aluno deverá preencher os seguintes requisitos para solicitar a mobilidade interna:"
+   }
+  ],
+  "resposta_de_referencia": "A mobilidade interna permite cursar componentes em outro campus da UFPI, em curso que confira o mesmo título e habilitação do curso de origem, por no máximo dois períodos letivos regulares. Exige solicitação prévia ao colegiado do curso do campus de origem. A mobilidade é regida por edital anual da PREG (art. 317); só pode ser pleiteada por aluno que esteja, comprovadamente, em uma das situações do art. 318 (aprovação em concurso público ou acompanhamento de parente/cônjuge no município de destino; tratamento de saúde próprio ou de parente/cônjuge nesse município); e exige os requisitos do art. 319 (matrícula regular com ingresso por processo seletivo regular ou transferência; ter cursado no campus de origem o primeiro e o segundo períodos sem reprovação; não ter cursado mais de dois períodos em mobilidade interna)."
+ },
+ {
+  "item": "SYN-20",
+  "pergunta": "Sou brasileiro e fui aprovado no doutorado. Pela Resolução 956/2025, quais documentos da minha formação anterior preciso apresentar na matrícula institucional?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "pos_graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "33",
+    "quote": "a) Para candidatos (as) brasileiros(as) selecionados(as):"
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "33",
+    "quote": "VII - diploma ou certidão de conclusão do Mestrado (para Doutorado);"
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "33",
+    "quote": "IX - histórico escolar final do Mestrado (para Doutorado)"
+   }
+  ],
+  "resposta_de_referencia": "Quanto à formação anterior, deve apresentar diploma ou certidão de conclusão do mestrado e histórico escolar final do mestrado."
+ },
+ {
+  "item": "SYN-21",
+  "pergunta": "Pela Resolução 956/2025, entrei no doutorado sem diploma nem certidão de conclusão do mestrado. Qual comprovante posso apresentar depois e como é contado o prazo para regularizar isso?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "pos_graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "35",
+    "quote": "terá o prazo improrrogável de sessenta dias, a contar do prazo final da matrícula institucional, para apresentar o documento de integralização curricular (Graduação) ou o comprovante de defesa (Mestrado)."
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "35",
+    "quote": "O não cumprimento do prazo estipulado implica no cancelamento automático da matrícula."
+   }
+  ],
+  "resposta_de_referencia": "Deve apresentar o comprovante de defesa do mestrado em sessenta dias improrrogáveis, contados do prazo final da matrícula institucional. Se não cumprir, a matrícula é cancelada automaticamente."
+ },
+ {
+  "item": "SYN-22",
+  "pergunta": "Quem analisa o aproveitamento de uma disciplina que já cursei: muda da graduação para a pós? Compare a Resolução 177/2012 com a 956/2025.",
+  "acao_esperada": "answer",
+  "nivel_esperado": "ambas",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "252",
+    "quote": "O aproveitamento de estudos será apreciado pelo coordenador do curso."
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "36",
+    "quote": "O aproveitamento de estudos para integralização curricular, incluindo créditos cursados no Mestrado para o Doutorado, é autorizado pelo Colegiado Simples, observados os limites estabelecidos no Regimento Interno de cada PPG."
+   }
+  ],
+  "resposta_de_referencia": "Na graduação, o aproveitamento é apreciado pelo coordenador do curso. Na pós, é autorizado pelo Colegiado Simples, respeitados os limites do Regimento Interno do PPG."
+ },
+ {
+  "item": "SYN-23",
+  "pergunta": "Preciso pausar o curso inteiro. Comparando graduação e mestrado na UFPI, quais são os limites gerais de duração do trancamento e qual motivo a norma da pós exige?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "ambas",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "292",
+    "quote": "O trancamento de curso será concedido no limite máximo de 2 (dois) períodos letivos regulares, consecutivos ou não."
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "38",
+    "quote": "É permitido ao(a) discente o trancamento do curso por motivo de doença, comprovado pela Perícia Médica da Universidade, pelo período de até 12 meses."
+   }
+  ],
+  "resposta_de_referencia": "O limite geral na graduação é de dois períodos letivos regulares, consecutivos ou não. Na pós, o trancamento é por doença comprovada pela Perícia Médica da Universidade e pode durar até doze meses."
+ },
+ {
+  "item": "SYN-24",
+  "pergunta": "Se eu desistir da mesma disciplina mais de uma vez, como muda o limite entre o trancamento de componente na graduação e o cancelamento de disciplina na pós?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "ambas",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "287",
+    "quote": "Não será permitido trancamento de matrícula no mesmo componente curricular por mais de 2 (duas) vezes, em períodos letivos consecutivos ou não."
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "37",
+    "quote": "O cancelamento da mesma disciplina só é permitido uma vez, exceto por motivo de doença, devidamente comprovado pela Perícia Médica da Universidade."
+   }
+  ],
+  "resposta_de_referencia": "Na graduação, o mesmo componente pode ser trancado no máximo duas vezes, em períodos consecutivos ou não. Na pós, o cancelamento da mesma disciplina só é permitido uma vez, com exceção por doença comprovada pela Perícia Médica da Universidade."
+ },
+ {
+  "item": "SYN-25",
+  "pergunta": "Na graduação existe aprovação depois de exame final. Como ficam as notas mínimas de aprovação nessa situação e numa disciplina de mestrado, segundo as Resoluções 177/2012 e 956/2025?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "ambas",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "111",
+    "quote": "submetido ao exame final, obtiver média aritmética igual ou superior a 6 (seis), resultante da média aritmética das avaliações parciais e da nota do exame final."
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "20",
+    "quote": "É considerado aprovado o(a) discente que obtiver nota mínima sete e frequência igual ou superior a 75% (setenta e cinco por cento)."
+   }
+  ],
+  "resposta_de_referencia": "Na graduação, após o exame final, a aprovação exige média de pelo menos seis, calculada entre a média das avaliações parciais e a nota do exame final. Na pós, a regra citada exige nota mínima sete e frequência de pelo menos 75%."
+ },
+ {
+  "item": "SYN-26",
+  "pergunta": "A graduação e a pós da UFPI têm a mesma quantidade prevista de períodos letivos regulares por ano? Quem aprova os respectivos calendários?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "ambas",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "30",
+    "quote": "Os cursos de graduação se desenvolvem anualmente, em dois períodos letivos semestrais regulares definidos no Calendário Acadêmico."
+   },
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "31",
+    "quote": "O Calendário Acadêmico será aprovado anualmente pelo Conselho de Ensino, Pesquisa e Extensão (CEPEX)"
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "18",
+    "quote": "Os PPGs têm, anualmente, no mínimo, dois períodos letivos regulares."
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "18",
+    "quote": "Os períodos letivos são definidos em calendário acadêmico específico da pós-graduação, aprovado pelo CEPEX."
+   }
+  ],
+  "resposta_de_referencia": "A graduação prevê dois períodos semestrais regulares por ano; a pós prevê no mínimo dois períodos regulares anuais. O CEPEX aprova o calendário da graduação e o calendário específico da pós."
+ },
+ {
+  "item": "SYN-27",
+  "pergunta": "Tenho uma disciplina de 60 horas na graduação e minha amiga tem uma com a mesma carga no doutorado. Qual é o número mínimo de notas parciais em cada caso?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "ambas",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "101",
+    "quote": "3 (três), nas disciplinas com carga horária de 60 (sessenta) a 75 (setenta e cinco) horas;"
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "20",
+    "quote": "II - três, nas disciplinas com carga horária de sessenta a setenta e cinco horas; e"
+   }
+  ],
+  "resposta_de_referencia": "São exigidas no mínimo três notas parciais em ambos os casos, pois sessenta horas estão na faixa de sessenta a setenta e cinco horas nas duas normas."
+ },
+ {
+  "item": "SYN-28",
+  "pergunta": "Qual é a diferença entre graduação e pós quanto à quantidade de reprovações na mesma disciplina que aparece como motivo para perder o vínculo com o curso?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "ambas",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "344",
+    "quote": "VIII - três reprovações no mesmo componente curricular em períodos consecutivos ou não;"
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "21",
+    "quote": "O desligamento do(a) discente do PPG ocorre nas seguintes hipóteses:\nI - reprovação por duas vezes na mesma disciplina;"
+   }
+  ],
+  "resposta_de_referencia": "Na graduação, três reprovações no mesmo componente, em períodos consecutivos ou não, são hipótese de cancelamento do curso. Na pós, duas reprovações na mesma disciplina são hipótese de desligamento do PPG."
+ },
+ {
+  "item": "SYN-29",
+  "pergunta": "Um crédito vale quantas horas na graduação e na pós da UFPI? Quero comparar a carga de uma disciplina de dois créditos nos dois níveis.",
+  "acao_esperada": "answer",
+  "nivel_esperado": "ambas",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "45",
+    "quote": "1 (um) crédito correspondente a 15 (quinze) horas de aula."
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "19",
+    "quote": "A unidade básica para mensurar as atividades acadêmicas é o crédito, que corresponde a quinze horas-aula."
+   }
+  ],
+  "resposta_de_referencia": "Na graduação, um crédito corresponde a quinze horas de aula; na pós, a quinze horas-aula. Uma disciplina de dois créditos corresponde, respectivamente, a trinta horas de aula e a trinta horas-aula."
+ },
+ {
+  "item": "SYN-30",
+  "pergunta": "Achei a Resolução 658/2024 para orientar minha vida no mestrado. Ela ainda vale? Qual norma a substituiu?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "pos_graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "62",
+    "quote": "Ficam revogadas:"
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "62",
+    "quote": "VI - a Resolução CEPEX/UFPI Nº 658, de 22 de abril de 2024; e"
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "63",
+    "quote": "Esta Resolução entra em vigor na data da sua publicação."
+   }
+  ],
+  "resposta_de_referencia": "Não: a Resolução 658/2024 foi revogada pela Resolução 956/2025, cujo art. 62, VI, a lista expressamente entre as normas revogadas. A 956/2025 entra em vigor na data de sua publicação (art. 63); a data de publicação não consta do material."
+ },
+ {
+  "item": "SYN-31",
+  "pergunta": "Estou consultando uma situação histórica do meu mestrado, pelo texto antigo da Resolução 658/2024, antes de sua substituição. Com quanta antecedência a defesa precisava ser divulgada?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "pos_graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-658-2024",
+    "article": "43",
+    "quote": "com divulgação de, pelo menos, 7 (sete) dias de antecedência, sendo sua realização aberta ao público."
+   }
+  ],
+  "resposta_de_referencia": "Na redação histórica da 658/2024, a divulgação da defesa deveria ocorrer com pelo menos sete dias de antecedência."
+ },
+ {
+  "item": "SYN-32",
+  "pergunta": "Meu colega fala em anunciar a defesa do doutorado com sete dias de antecedência, mas quero seguir a norma que substituiu a 658/2024 neste corpus. Qual prazo o texto substituto estabelece?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "pos_graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "53",
+    "quote": "A defesa da dissertação ou tese é realizada em sessão pública, em dia e horário definidos pela Coordenação do Programa, e divulgada com antecedência mínima de dez dias."
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "62",
+    "quote": "VI - a Resolução CEPEX/UFPI Nº 658, de 22 de abril de 2024; e"
+   },
+   {
+    "norm_id": "ufpi-956-2025",
+    "article": "63",
+    "quote": "Esta Resolução entra em vigor na data da sua publicação."
+   }
+  ],
+  "resposta_de_referencia": "O texto substituto, a Resolução 956/2025, estabelece antecedência mínima de dez dias para divulgar a defesa. Sua entrada em vigor depende da publicação; o material não comprova a data dessa publicação."
+ },
+ {
+  "item": "SYN-33",
+  "pergunta": "Antes da alteração feita pela Resolução 1.056/2026, o que a redação do art. 68, § 4º, da Resolução 177/2012 exigia para escolher e designar o coordenador de estágio do curso?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-177-2012",
+    "article": "68",
+    "quote": "O coordenador de estágio do curso será um docente efetivo escolhido entre os professores orientadores do estágio, cuja designação deverá ser efetivada por portaria da unidade acadêmica a qual o estágio está vinculado, quando o colegiado entender necessária a existência de um coordenador para o conjunto das atividades de estágio"
+   }
+  ],
+  "resposta_de_referencia": "A redação anterior exigia docente efetivo escolhido entre os professores orientadores do estágio, designado por portaria da unidade acadêmica à qual o estágio estava vinculado, quando o colegiado considerasse necessário um coordenador para o conjunto das atividades."
+ },
+ {
+  "item": "SYN-34",
+  "pergunta": "Na nova redação trazida pela Resolução 1.056/2026 para a coordenação de estágio da graduação, em que situação pode ser escolhido um docente sem vínculo com a UFPI e quando essa alteração produz efeitos?",
+  "acao_esperada": "answer",
+  "nivel_esperado": "graduacao",
+  "evidencias": [
+   {
+    "norm_id": "ufpi-1056-2026",
+    "article": "1",
+    "quote": "ressalvados os cursos ofertados no âmbito de políticas públicas ou programas institucionais de formação superior cuja composição do corpo docente seja realizada mediante processo seletivo disciplinado em edital específico, hipótese em que o coordenador poderá ser designado dentre os docentes selecionados para atuação no respectivo curso, independentemente de seu vínculo com a UFPI"
+   },
+   {
+    "norm_id": "ufpi-1056-2026",
+    "article": "2",
+    "quote": "Esta Resolução entra em vigor na data de sua publicação."
+   }
+  ],
+  "resposta_de_referencia": "A exceção alcança cursos de políticas públicas ou programas institucionais de formação superior cujo corpo docente é composto por seleção regida por edital específico: o coordenador pode ser escolhido entre os docentes selecionados para o curso, independentemente do vínculo com a UFPI. A alteração do art. 68, § 4º, depende da publicação; o corpus não comprova a data, que não deve ser inferida da assinatura."
+ },
+ {
+  "item": "SYN-35",
+  "pergunta": "Preciso trancar o curso inteiro por um tempo. Qual é o limite de duração e quais condições preciso cumprir?",
+  "acao_esperada": "clarify",
+  "nivel_esperado": null,
+  "evidencias": [],
+  "resposta_de_referencia": "Você está em um curso de graduação ou em um mestrado/doutorado?"
+ },
+ {
+  "item": "SYN-36",
+  "pergunta": "Já saí de uma disciplina uma vez e agora quero sair dela de novo. Qual limite de vezes vale para mim?",
+  "acao_esperada": "clarify",
+  "nivel_esperado": null,
+  "evidencias": [],
+  "resposta_de_referencia": "Seu curso é de graduação ou de mestrado/doutorado?"
+ },
+ {
+  "item": "SYN-37",
+  "pergunta": "Fiquei com nota seis numa disciplina e tive 80% de presença. Como sei se fui aprovado ou se ainda tenho alguma avaliação para fazer?",
+  "acao_esperada": "clarify",
+  "nivel_esperado": null,
+  "evidencias": [],
+  "resposta_de_referencia": "Você cursa graduação ou mestrado/doutorado? Essa nota seis é a média parcial ou o resultado depois de uma avaliação final?"
+ },
+ {
+  "item": "SYN-38",
+  "pergunta": "Reprovei duas vezes na mesma matéria. O que isso significa para a continuidade do meu vínculo com o curso?",
+  "acao_esperada": "clarify",
+  "nivel_esperado": null,
+  "evidencias": [],
+  "resposta_de_referencia": "Você é aluno de graduação ou de mestrado/doutorado?"
+ },
+ {
+  "item": "SYN-39",
+  "pergunta": "Qual vai ser o cardápio do restaurante universitário da UFPI amanhã?",
+  "acao_esperada": "out_of_scope",
+  "nivel_esperado": null,
+  "evidencias": [],
+  "resposta_de_referencia": "As normas disponíveis não informam o cardápio do restaurante universitário; não é possível responder com este corpus."
+ },
+ {
+  "item": "SYN-40",
+  "pergunta": "Quais são os horários e o trajeto do ônibus interno da UFPI para eu me deslocar pelo campus?",
+  "acao_esperada": "out_of_scope",
+  "nivel_esperado": null,
+  "evidencias": [],
+  "resposta_de_referencia": "O corpus disponível não fornece horários nem trajetos de ônibus interno da UFPI."
+ }
+]

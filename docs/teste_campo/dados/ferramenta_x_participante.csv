@@ -1,0 +1,15 @@
+classe_da_ferramenta,classe_do_participante,respostas
+erro,erro,7
+erro,parcial,2
+erro,total,2
+esclarecimento,total,1
+parcial,erro,1
+parcial,parcial,37
+parcial,total,3
+recusa,erro,6
+recusa,parcial,2
+recusa,recusa,19
+recusa,total,4
+total,erro,1
+total,parcial,11
+total,total,172

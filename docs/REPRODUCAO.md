@@ -2,6 +2,17 @@
 
 Este snapshot preserva código, corpora, datasets, protocolos e parte das evidências históricas. Não contém todos os dados brutos e anotações das comparações finais. Uma execução nova não reproduz automaticamente os números publicados: provedor, modelo, índice, gold, configuração e repetição precisam ser identificados.
 
+## Recalcular os resultados do TCC II
+
+Dois scripts, sem dependências e sem chamadas a APIs, refazem os números do texto a partir dos resultados registrados:
+
+```bash
+python docs/teste_campo/dados/reproduzir.py
+python evaluation/results/comparacoes_tcc2/reproduzir.py
+```
+
+O primeiro cobre o [teste de campo](teste_campo/dados/README.md), com dados agregados; o segundo, as [comparações técnicas](../evaluation/results/comparacoes_tcc2/README.md), por pergunta. O código usado no teste de campo está no ramo [`versao-de-campo`](https://github.com/wesleycoutinhodev/bisco-agente-normativo/tree/versao-de-campo).
+
 ## Preparação e testes
 
 A partir de `code/`, com Python 3.12 e `uv`, instale as dependências fixadas:

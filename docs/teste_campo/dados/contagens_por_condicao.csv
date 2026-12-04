@@ -1,0 +1,23 @@
+grupo,condicao,medida,contagem,total
+graduacao,consulta_manual,dispositivo: nao,13,200
+graduacao,consulta_manual,dispositivo: nao_citou,87,200
+graduacao,consulta_manual,dispositivo: sim,100,200
+graduacao,consulta_manual,respostas 'não sei',17,200
+graduacao,consulta_assistida,dispositivo: nao,4,200
+graduacao,consulta_assistida,dispositivo: nao_citou,81,200
+graduacao,consulta_assistida,dispositivo: sim,115,200
+graduacao,consulta_assistida,respostas 'não sei',0,200
+graduacao,consulta_assistida,origem: ferramenta,171,200
+graduacao,consulta_assistida,origem: ferramenta_lembranca,23,200
+graduacao,consulta_assistida,origem: lembranca,6,200
+pos_graduacao,consulta_manual,dispositivo: nao,9,70
+pos_graduacao,consulta_manual,dispositivo: nao_citou,26,70
+pos_graduacao,consulta_manual,dispositivo: sim,35,70
+pos_graduacao,consulta_manual,respostas 'não sei',5,70
+pos_graduacao,consulta_assistida,dispositivo: nao,2,70
+pos_graduacao,consulta_assistida,dispositivo: nao_citou,33,70
+pos_graduacao,consulta_assistida,dispositivo: sim,35,70
+pos_graduacao,consulta_assistida,respostas 'não sei',0,70
+pos_graduacao,consulta_assistida,origem: ferramenta,51,70
+pos_graduacao,consulta_assistida,origem: ferramenta_lembranca,15,70
+pos_graduacao,consulta_assistida,origem: lembranca,4,70

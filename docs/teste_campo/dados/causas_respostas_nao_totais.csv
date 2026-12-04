@@ -1,0 +1,19 @@
+questao,o_que_ocorreu,respostas
+G01,conclusão errada ou contraditória cortada,8
+G01,conteúdo correto escrito e cortado,7
+G01,parte exigida não escrita pelo gerador ou escrita errada,2
+G02,parte exigida não escrita pelo gerador ou escrita errada,1
+G05,conteúdo correto escrito e cortado,1
+G06,conteúdo correto escrito e cortado,3
+G08,conteúdo correto escrito e cortado,11
+G08,parte exigida não escrita pelo gerador ou escrita errada,1
+G09,conteúdo correto escrito e cortado,2
+G10,conteúdo correto escrito e cortado,2
+G10,parte exigida não escrita pelo gerador ou escrita errada,18
+P03,conteúdo correto perdido na substituição do reparo,4
+P04,conteúdo correto escrito e cortado,3
+P04,parte exigida não escrita pelo gerador ou escrita errada,1
+P06,conteúdo correto escrito e cortado,1
+P07,conteúdo correto escrito e cortado,1
+P07,parte exigida não escrita pelo gerador ou escrita errada,3
+P09,artigo necessário não recuperado,7

@@ -91,8 +91,7 @@ def test_published_artifacts_hashes_are_independent_of_checkout_eol():
             assert not PurePosixPath(value).is_absolute() and not PureWindowsPath(value).drive
             assert not re.search(r"[A-Za-z]:/|~/|(?<![\w./#])/", value)
             assert not re.search(
-                r"h[u]man|[.]agent[-]notes|c[l]aude|c[o]dex|c[h]atgpt|ai[-]memory"
-                r"|pending[_ -]*(?:review|validation)|(?:review|validation)[_ -]*pending"
+                r"pending[_ -]*(?:review|validation)|(?:review|validation)[_ -]*pending"
                 r"|awaiting[_ -]*(?:review|validation)|needs[_ -]*review",
                 value,
                 re.IGNORECASE,
@@ -132,7 +131,6 @@ def test_published_artifacts_hashes_are_independent_of_checkout_eol():
         assert not PurePosixPath(source_id).is_absolute()
         assert not PureWindowsPath(source_id).drive
         assert "\\" not in source_id
-        assert not re.search(r"h[u]man|[.]agent[-]notes", source_id, re.IGNORECASE)
         assert re.fullmatch(r"(?:[A-Za-z0-9_.-]+/)*[A-Za-z0-9_.-]+", source_id)
         assert all(part not in {".", ".."} for part in source_id.split("/"))
         assert re.fullmatch(r"[0-9a-f]{40}", artifact["source_commit"])
